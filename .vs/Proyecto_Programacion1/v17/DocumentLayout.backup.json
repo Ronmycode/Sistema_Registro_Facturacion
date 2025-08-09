@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ronee\\source\\repos\\Proyecto_Programacion1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4A4D1D20-8F0D-4A25-9479-5CC32F5B03E0}|Proyecto_Programacion1\\Proyecto_Programacion1.csproj|c:\\users\\ronee\\source\\repos\\proyecto_programacion1\\proyecto_programacion1\\about.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A4D1D20-8F0D-4A25-9479-5CC32F5B03E0}|Proyecto_Programacion1\\Proyecto_Programacion1.csproj|solutionrelative:proyecto_programacion1\\about.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A4D1D20-8F0D-4A25-9479-5CC32F5B03E0}|Proyecto_Programacion1\\Proyecto_Programacion1.csproj|c:\\users\\ronee\\source\\repos\\proyecto_programacion1\\proyecto_programacion1\\about.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A4D1D20-8F0D-4A25-9479-5CC32F5B03E0}|Proyecto_Programacion1\\Proyecto_Programacion1.csproj|solutionrelative:proyecto_programacion1\\about.aspx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "About.aspx.designer.cs",
+              "DocumentMoniker": "C:\\Users\\Ronee\\source\\repos\\Proyecto_Programacion1\\Proyecto_Programacion1\\About.aspx.designer.cs",
+              "RelativeDocumentMoniker": "Proyecto_Programacion1\\About.aspx.designer.cs",
+              "ToolTip": "C:\\Users\\Ronee\\source\\repos\\Proyecto_Programacion1\\Proyecto_Programacion1\\About.aspx.designer.cs",
+              "RelativeToolTip": "Proyecto_Programacion1\\About.aspx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T00:44:25.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "About.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\Ronee\\source\\repos\\Proyecto_Programacion1\\Proyecto_Programacion1\\About.aspx.cs",
+              "RelativeDocumentMoniker": "Proyecto_Programacion1\\About.aspx.cs",
+              "ToolTip": "C:\\Users\\Ronee\\source\\repos\\Proyecto_Programacion1\\Proyecto_Programacion1\\About.aspx.cs",
+              "RelativeToolTip": "Proyecto_Programacion1\\About.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T00:44:05.757Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
